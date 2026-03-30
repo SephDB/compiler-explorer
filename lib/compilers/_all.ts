@@ -106,6 +106,7 @@ export {MadPascalCompiler} from './madpascal.js';
 export {MovfuscatorCompiler} from './movfuscator.js';
 export {MrustcCompiler} from './mrustc.js';
 export {Msp430Compiler} from './msp430.js';
+export {MWCCCompiler} from './mwcc.js';
 export {NasmCompiler} from './nasm.js';
 export {NimCompiler} from './nim.js';
 export {NumbaCompiler} from './numba.js';

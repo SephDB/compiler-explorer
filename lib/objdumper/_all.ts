@@ -24,6 +24,7 @@
 
 export {BinutilsObjdumper} from './binutils.js';
 export {DefaultObjdumper} from './default.js';
+export {DtkToolChainObjdumper} from './dtktoolchain.js';
 export {ElfToolChainObjdumper} from './elftoolchain.js';
 export {LlvmObjdumper} from './llvm.js';
 export {Da65Objdumper} from './da65.js';

@@ -124,6 +124,7 @@ export async function executeDirect(
     const child = child_process.spawn(command, args, {
         cwd: cwd,
         env: env,
+        shell: true,
         detached: process.platform === 'linux',
     });
     let running = true;

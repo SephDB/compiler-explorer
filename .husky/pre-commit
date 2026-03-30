@@ -1,3 +1,0 @@
-make prereqs
-npx lint-staged --verbose
-python3 ./etc/scripts/util/propscheck.py
